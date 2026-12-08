@@ -21,7 +21,7 @@ jobs:
             run: sleep 10
           
           - name: Executar os testes com Cypress
-            run: docker compose run --rom cypress
+            run: docker compose run --rm cypress
           
           - name: Salvar evidências
             if: always()
